@@ -1,5 +1,9 @@
-const unusedVariable = 1;
+import { useState } from "react";
 
-export default function eslintError() {
-  return naoExiste();
+export default function EslintError({ show }) {
+  if (show) {
+    useState(0);
+  }
+
+  return <p>Don't do this</p>;
 }
