@@ -15,6 +15,7 @@ Clone do [TabNews](https://www.tabnews.com.br), plataforma brasileira de conteú
 - `npm run dev`: inicia o servidor de desenvolvimento em http://localhost:3000
 - `npm run build`: gera o build de produção
 - `npm start`: serve o build de produção
+- `npm test`: faz o build, sobe o servidor de produção na porta 3100, roda os testes do Vitest e desliga o servidor
 - `npm run lint`: roda o ESLint no projeto
 - `npm run format`: formata os arquivos com o Prettier
 - `npm run format:check`: verifica a formatação sem alterar arquivos
