@@ -26,7 +26,7 @@ export default async function Home() {
     <main className="main">
       <Confetti />
       <div className="card">
-        <h1>Em manutenção</h1>
+        <h1>Em construção</h1>
         <p>
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
           internet para quem trabalha com tecnologia e precisa consumir
