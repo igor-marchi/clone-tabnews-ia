@@ -7,7 +7,8 @@ describe("servidor de produção", () => {
     const response = await fetch(baseUrl);
 
     expect(response.status).toBe(200);
-    expect(await response.text()).toContain("Em construção");
+    // Olha o <h1>: o <title> do layout também tem "Em construção".
+    expect(await response.text()).toMatch(/<h1[^>]*>Em construção<\/h1>/);
   });
 
   test("um endereço inexistente retorna erro de cliente", async () => {
